@@ -9,3 +9,5 @@ Libraries (You do not have to install them manually) -
 Programs to install -
 
 * Pathplanner (https://github.com/mjansen4857/pathplanner/releases/)
+
+Nehuel's 78 programming & format guide: https://docs.google.com/document/d/1HkC47h1HhdO_3WThH5GcE7_0DdyWTwUA0JC9CbZY2Mk/
