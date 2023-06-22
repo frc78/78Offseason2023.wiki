@@ -1,0 +1,5 @@
+To use AdvantageKit to it's full advantage, we use a plugin called gversion. This plugin creates a file that contains git information, such as current branch, git hash, and it's dirtyness (whether the latest changes are pushed or not). This is then logged in the AdvantageKit log file which we can then use to revert to the exact code we used when we logged that file.
+
+The problem arises, however, when we try to build this repository for the first time. Since the BuildConstants file is being ignored by git (intentionally), when we try to build the repository, we run into a compile error since there are lines that use the BuildConstants file, yet that file hasn't been create yet because the code has never been built. So, we must take a few steps, only for the first build, to mitigate this.
+
+# This page is a work in progress!
