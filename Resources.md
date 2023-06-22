@@ -17,6 +17,8 @@ Here are the recourses we are using for this repository:
 
 ### Programs to install
 
+* Git (https://git-scm.com/downloads)
+* Github desktop (https://desktop.github.com/)
 * Pathplanner (https://github.com/mjansen4857/pathplanner/releases/)
 * AdvantageScope (https://github.com/Mechanical-Advantage/AdvantageScope/releases/)
 
