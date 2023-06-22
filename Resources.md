@@ -24,5 +24,5 @@ Here are the recourses we are using for this repository:
 
 ### Additional Resources
 
-Nehuel's 78 programming & format guide: https://docs.google.com/document/d/1HkC47h1HhdO_3WThH5GcE7_0DdyWTwUA0JC9CbZY2Mk/
-Github Copilot: It is an AI-powered assistant that provides very useful autocomplete and prompt-to-code functionality. Needs a subscription usually, but students can get it for free, you just need to sign up for GitHub education (https://education.github.com/pack). Then download it as a Visual Studio Code extension
+* Nehuel's 78 programming & format guide: https://docs.google.com/document/d/1HkC47h1HhdO_3WThH5GcE7_0DdyWTwUA0JC9CbZY2Mk/
+* Github Copilot: It is an AI-powered assistant that provides very useful autocomplete and prompt-to-code functionality. Needs a subscription usually, but students can get it for free, you just need to sign up for GitHub education (https://education.github.com/pack). Then download it as a Visual Studio Code extension
